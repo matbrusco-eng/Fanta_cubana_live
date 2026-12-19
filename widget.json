@@ -1,0 +1,11 @@
+{
+ "mercato_inizio": "2027-01-03T23:00:00Z",
+ "mercato_fine": "2027-01-05T23:00:00Z",
+ "prossimo_match": "2026-12-19T19:45:00Z",
+ "giornata_lega": 14,
+ "giornata_sa": 17,
+ "primo_fischio": "2027-01-02T11:30:00Z",
+ "finestra_aperta": false,
+ "inviata": false,
+ "inviata_il": null
+}
